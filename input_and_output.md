@@ -47,7 +47,7 @@ Prints out the given `format` and replaces any `{}` with the corresponding trail
 **Return value:** `VOID`.
 
 
-For more complex examples check [input_output.nst](../blob/main/examples.input_output.nst)
+For more complex examples check [input_output.nst](../blob/main/examples/input_output.nst)
 
 
 ___
@@ -74,7 +74,7 @@ Returns a string containing the debug info of `val`, similar to using `"{:?}"` i
 **Return value:** `STR` containing the debug info.
 
 
-For more complex examples check [input_output.nst](../blob/main/examples.input_output.nst)
+For more complex examples check [input_output.nst](../blob/main/examples/input_output.nst)
 
 
 ___
@@ -101,7 +101,7 @@ Returns a string containing the debug info of `val` in a "pretty" format, simila
 **Return value:** `STR` containing the pretty debug info.
 
 
-For more complex examples check [input_output.nst](../blob/main/examples.input_output.nst)
+For more complex examples check [input_output.nst](../blob/main/examples/input_output.nst)
 
 ___
 ## **format**
@@ -129,7 +129,7 @@ Does the same as `print`, but instead of printing it to the screen, it returns t
 **Return value:** `STR` containing the formated string.
 
 
-For more complex examples check [input_output.nst](../blob/main/examples.input_output.nst)
+For more complex examples check [input_output.nst](../blob/main/examples/input_output.nst)
 
 ___
 ## **input**
