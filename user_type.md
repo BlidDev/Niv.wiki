@@ -132,3 +132,55 @@ Retrieves the value of UserType object `name`'s field called `field_name`.
 **Return value:** The value of the field.
 
 For more complex examples check [user_type.glg](../examples/user_type.glg)
+
+___
+## **setf_c**
+
+**usage example:**
+```Cpp
+// template
+setf name field_names.. val
+
+// specific use
+setf_c obj1 pos x 5
+// pretty much obj1.pos.x = 5
+```
+    
+
+**Args:**
+
+* `name`: `STR` or `CHAR`
+* `field_names`: List of `STR` or `CHAR`
+* `val`: Any value
+
+
+**Desc:**
+
+Setf chained. When an object has a field of its own (say `player.pos`) and you need to set one of the _fileds_ filed then you'd use this command.
+
+**Return value:** The value of `val`.
+___
+## **getf_c**
+
+**usage example:**
+```Cpp
+// template
+setf name field_names..
+
+// specific use
+set f (setf_c obj1 pos x 5)
+// pretty much f = obj1.pos.x 
+```
+    
+
+**Args:**
+
+* `name`: `STR` or `CHAR`
+* `field_names`: List of `STR` or `CHAR`
+
+
+**Desc:**
+
+Setf chained. When an object has a field of its own (say `player.pos`) and you need to get one of the _fileds_ filed then you'd use this command.
+
+**Return value:** The value of the nested field.

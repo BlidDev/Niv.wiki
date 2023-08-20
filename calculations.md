@@ -171,3 +171,142 @@ A command that take a numeric value `num` and returns its absolute value.
 **Return value:** The abs of `num`: `I32` or `F32`.
 
 For more complex examples check [calculations.glg](../examples/calculations.glg)
+
+___
+## **sin**
+
+**usage example:**
+```cpp
+// template
+sin num
+
+// specific use
+sin 0.3
+```
+    
+
+**Args:**
+
+* `num`: `I32` or `F32` in **degrees**
+
+
+**Desc:**
+
+Calculates the sin value of `num` and returns it.
+
+
+**Return value:** `F32`.
+
+___
+## **cos**
+
+**usage example:**
+```cpp
+// template
+cos num
+
+// specific use
+cos 0.3
+```
+    
+
+**Args:**
+
+* `num`: `I32` or `F32` in **degrees**
+
+
+**Desc:**
+
+Calculates the cos value of `num` and returns it.
+
+___
+## **tan**
+
+**usage example:**
+```cpp
+// template
+tan num
+
+// specific use
+tan 0.3
+```
+    
+
+**Args:**
+
+* `num`: `I32` or `F32` in **degrees**
+
+
+**Desc:**
+
+Calculates the tan value of `num` and returns it.
+
+___
+## **asin**
+
+**usage example:**
+```cpp
+// template
+asin num
+
+// specific use
+asin 0.3
+```
+    
+
+**Args:**
+
+* `num`: `I32` or `F32`
+
+
+**Desc:**
+
+Calculates the asin value of `num` and returns it in **degrees**
+
+
+**Return value:** `F32`.
+
+___
+## **acos**
+
+**usage example:**
+```cpp
+// template
+acos num
+
+// specific use
+acos 0.3
+```
+    
+
+**Args:**
+
+* `num`: `I32` or `F32`
+
+
+**Desc:**
+
+Calculates the acos value of `num` and returns it in **degrees**
+
+
+___
+## **atan**
+
+**usage example:**
+```cpp
+// template
+atan num
+
+// specific use
+atan 0.3
+```
+    
+
+**Args:**
+
+* `num`: `I32` or `F32`
+
+
+**Desc:**
+
+Calculates the atan value of `num` and returns it in **degrees**.
