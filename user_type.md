@@ -76,7 +76,7 @@ Creates and returns a new UserType with custom values, given in order to the com
 
 **Return value:** The constructed UserType object.
 
-For more complex examples check [user_type.nst](../examples/user_type.nst)
+For more complex examples check [user_type.nst](examples/user_type.nst)
 
 ___
 ## **setf**
