@@ -75,7 +75,7 @@ make WORKER ~*PERSON "fighting the king"
 Creates and returns a new UserType with custom values, given in order to the command (see specific example).
 
 **Return value:** The constructed UserType object.
-[I'm a relative reference to a repository file](../blob/main/examples/user_type.nst)
+For more complex examples check [user_type.nst](../blob/main/examples/user_type.nst)
 
 For more complex examples check [user_type.nst](../blob/master/examples/user_type.nst)
 
