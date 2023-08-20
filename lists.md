@@ -34,7 +34,7 @@ Returns an empty list.
 **Return value:** `LIST`.
 
 
-For more complex examples check [lists.nst](../examples/lists.nst)
+For more complex examples check [lists.nst](../blob/main/examples/lists.nst)
 
 ___
 ## **llen**
@@ -82,7 +82,7 @@ Creates a list `times` long and sets every element to `val`.
 
 **Return value:** `LIST`.
 
-For more complex examples check [lists.nst](../examples/lists.nst)
+For more complex examples check [lists.nst](../blob/main/examples/lists.nst)
 
 
 ___
@@ -109,7 +109,7 @@ Repeats the elements inside `val` `times` times and returns that as a `LIST`.
 
 **Return value:** `LIST`.
 
-For more complex examples check [lists.nst](../examples/lists.nst)
+For more complex examples check [lists.nst](../blob/main/examples/lists.nst)
 
 ___
 ## **gete**
@@ -135,7 +135,7 @@ Returns the value of the element at `index` in a given list called `name`.
 
 **Return value:** Any value.
 
-For more complex examples check [lists.nst](../examples/lists.nst)
+For more complex examples check [lists.nst](../blob/main/examples/lists.nst)
 
 ___
 ## **sete**
@@ -162,7 +162,7 @@ Sets the value of the element at `index` in a given list called `name` to the va
 
 **Return value:** Value of `val`.
 
-For more complex examples check [lists.nst](../examples/lists.nst)
+For more complex examples check [lists.nst](../blob/main/examples/lists.nst)
 
 ___
 ## **lpush**
@@ -188,7 +188,7 @@ Appends a new element with value of `val` to the end a a given list called `name
 
 **Return value:** Value of `val`.
 
-For more complex examples check [lists.nst](../examples/lists.nst)
+For more complex examples check [lists.nst](../blob/main/examples/lists.nst)
 
 ___
 ## **lpop**
@@ -213,7 +213,7 @@ Removes the last element of a given list called `name` and returns its value.
 
 **Return value:** Value of former last element.
 
-For more complex examples check [lists.nst](../examples/lists.nst)
+For more complex examples check [lists.nst](../blob/main/examples/lists.nst)
 
 
 ___
@@ -240,7 +240,7 @@ Removes the element at `index` in a given list called `name` and returns its val
 
 **Return value:** Value of the removed element.
 
-For more complex examples check [lists.nst](../examples/lists.nst)
+For more complex examples check [lists.nst](../blob/main/examples/lists.nst)
 
 
 ___
@@ -262,4 +262,4 @@ Clears all of the elements in a given list called `name`.
 
 **Return value:** `VOID`.
 
-For more complex examples check [lists.nst](../examples/lists.nst)
+For more complex examples check [lists.nst](../blob/main/examples/lists.nst)
