@@ -103,7 +103,7 @@ Sets the field `field_name` of UserType `name` to `val`.
 
 **Return value:** The value of `val`.
 
-For more complex examples check [user_type.nst](../examples/user_type.nst)
+For more complex examples check [user_type.nst](../blob/main/examples/user_type.nst)
 
 ___
 ## **getf**
@@ -130,7 +130,7 @@ Retrieves the value of UserType object `name`'s field called `field_name`.
 
 **Return value:** The value of the field.
 
-For more complex examples check [user_type.nst](../examples/user_type.nst)
+For more complex examples check [user_type.nst](../blob/main/examples/user_type.nst)
 
 ___
 ## **setf_c**
