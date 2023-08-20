@@ -157,7 +157,7 @@ Prints the formatted given message in `msg` and requests input from the user.
 **Return value:** `STR` containing the user's input.
 
 
-For more complex examples check [input_output.nst](../blob/main/examples.input_output.nst)
+For more complex examples check [input_output.nst](../blob/main/examples/input_output.nst)
 ___
 ## **inputcast**
 
@@ -185,5 +185,5 @@ Prints the given formated message in `msg`, requests input from the user, and re
 **Return value:** The value of the casted input.
 
 
-For more complex examples check [input_output.nst](../blob/main/examples.input_output.nst)
+For more complex examples check [input_output.nst](../blob/main/examples/input_output.nst)
 

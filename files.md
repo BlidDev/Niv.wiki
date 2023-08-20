@@ -33,7 +33,7 @@ _Important to note:_ `path` is relative to the path of the `Nest` executable, no
 
 **Return value:** `VOID`.
 
-For more complex examples check [files.nst](../examples/files.nst)
+For more complex examples check [files.nst](../blob/main/examples/files.nst)
 
 ___
 ## **readbuf**
@@ -57,7 +57,7 @@ Reads the entirety of an **already opened** input file and returns it as a singl
 
 **Return value:** `STR`.
 
-For more complex examples check [files.nst](../examples/files.nst)
+For more complex examples check [files.nst](../blob/main/examples/files.nst)
 
 ___
 ## **writef**
@@ -83,7 +83,7 @@ Writes `val` to an **already opened** output file at `path`, and erases all text
 
 **Return value:** `VOID`.
 
-For more complex examples check [files.nst](../examples/files.nst)
+For more complex examples check [files.nst](../blob/main/examples/files.nst)
 
 
 ___
@@ -108,4 +108,4 @@ Closes an opened file at `path` at either mode.
 
 **Return value:** `VOID`.
 
-For more complex examples check [files.nst](../examples/files.nst)
+For more complex examples check [files.nst](../blob/main/examples/files.nst)
