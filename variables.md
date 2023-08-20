@@ -41,7 +41,7 @@ Creates a variable called the value of `name` (or overrides an existing one) and
 
 **Return value:** The value of `val`.
 
-For more complex examples check [variables.glg](../examples/variables.glg)
+For more complex examples check [variables.nst](../examples/variables.nst)
 
 ___
 ## **release**
@@ -63,7 +63,7 @@ Releases the given variable called `name` from memory and returns its value; cra
 
 **Return value:** The value of the released variable.
 
-For more complex examples check [variables.glg](../examples/variables.glg)
+For more complex examples check [variables.nst](../examples/variables.nst)
 
 ___
 ## **reset**
@@ -79,4 +79,4 @@ Releases all variables in the program.
 
 **Return value:** `VOID`.
 
-For more complex examples check [variables.glg](../examples/variables.glg)
+For more complex examples check [variables.nst](../examples/variables.nst)

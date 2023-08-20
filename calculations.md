@@ -46,7 +46,7 @@ Available operations are:
 
 **Return value:** The result of the operation.
 
-For more complex examples check [calculations.glg](../examples/calculations.glg)
+For more complex examples check [calculations.nst](../examples/calculations.nst)
 
 ___
 ## **op**
@@ -92,7 +92,7 @@ Available operations are:
 
 **Return value:** The value of modified `a`.
 
-For more complex examples check [calculations.glg](../examples/calculations.glg)
+For more complex examples check [calculations.nst](../examples/calculations.nst)
 
 ___
 ## **sqrt**
@@ -119,7 +119,7 @@ Calculates the square root of `num` and returns it.
 
 **Return value:** The square root of `num`, always a `F32`.
 
-For more complex examples check [calculations.glg](../examples/calculations.glg)
+For more complex examples check [calculations.nst](../examples/calculations.nst)
 
 ___
 ## **inv**
@@ -146,7 +146,7 @@ A command that takes a bool `flag` and returns its opposite value.
 
 **Return value:** The opposite of `flag`: `BOOL`
 
-For more complex examples check [calculations.glg](../examples/calculations.glg)
+For more complex examples check [calculations.nst](../examples/calculations.nst)
 
 ___
 ## **abs**
@@ -170,7 +170,7 @@ A command that take a numeric value `num` and returns its absolute value.
 
 **Return value:** The abs of `num`: `I32` or `F32`.
 
-For more complex examples check [calculations.glg](../examples/calculations.glg)
+For more complex examples check [calculations.nst](../examples/calculations.nst)
 
 ___
 ## **sin**

@@ -76,7 +76,7 @@ Creates and returns a new UserType with custom values, given in order to the com
 
 **Return value:** The constructed UserType object.
 
-For more complex examples check [user_type.glg](../examples/user_type.glg)
+For more complex examples check [user_type.nst](../examples/user_type.nst)
 
 ___
 ## **setf**
@@ -104,7 +104,7 @@ Sets the field `field_name` of UserType `name` to `val`.
 
 **Return value:** The value of `val`.
 
-For more complex examples check [user_type.glg](../examples/user_type.glg)
+For more complex examples check [user_type.nst](../examples/user_type.nst)
 
 ___
 ## **getf**
@@ -131,7 +131,7 @@ Retrieves the value of UserType object `name`'s field called `field_name`.
 
 **Return value:** The value of the field.
 
-For more complex examples check [user_type.glg](../examples/user_type.glg)
+For more complex examples check [user_type.nst](../examples/user_type.nst)
 
 ___
 ## **setf_c**

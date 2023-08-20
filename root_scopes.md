@@ -76,7 +76,7 @@ Runs the root scope named `name` and passes `Args` as the root scope's arguments
 **Return value:** The return value of the root scope.
 
 
-For more complex examples check [root_scopes.glg](../root_scopes.glg)
+For more complex examples check [root_scopes.nst](../root_scopes.nst)
 
 ___
 ## **return**
@@ -105,4 +105,4 @@ Exits the current root scope and sets its return value to `val`.
 **Return value:** `RETURN`.
 
 
-For more complex examples check [root_scopes.glg](../root_scopes.glg)
+For more complex examples check [root_scopes.nst](../root_scopes.nst)

@@ -54,7 +54,7 @@ Runs [`cal`](calculations.md) on `a`, `op`, and `b`. If it returns `true`, the p
 
 **Return value:** `VOID`.
 
-For more complex examples check [if_statements.glg](../examples/if_statements.glg)
+For more complex examples check [if_statements.nst](../examples/if_statements.nst)
 
 
 ___
@@ -86,5 +86,5 @@ Runs [`cal`](calculations.md) on `a`, `op`, and `b`. If it returns `true`, the p
 
 **Return value:** The returned value of the traversed node or `VOID` if nothing is traversed.
 
-For more complex examples check [if_statements.glg](../examples/if_statements.glg)
+For more complex examples check [if_statements.nst](../examples/if_statements.nst)
 while <-- What is this?
