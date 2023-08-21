@@ -6,22 +6,22 @@ Here you can check out commands and what they do or even learn the entire langua
 
 **Setup:**
 * [installation](installation)
-* [how_it_works](how_it_works.md)
-* [first_project](first_project.md)
+* [how_it_works](how_it_works)
+* [first_project](first_project)
 
 **Basic:**
 * [variables](variables.md)
-* [input_and_output](input_and_output.md)
+* [input_and_output](input_and_output)
 * [calculations](calculations.md)
-* [if_statements](if_statements.md)
-* [lists](lists.md)
+* [if_statements](if_statements)
+* [lists](lists)
 
 **A bit more advanced:**
-* [root_scopes](root_scopes.md)
-* [user_type](user_type.md)
-* [graphics](graphics.md)
-* [os_events](os_events.md)
-* [time](time.md)
-* [misc](misc.md)
-* [string](string.md)
-* [files](files.md)
+* [root_scopes](root_scopes)
+* [user_type](user_type)
+* [graphics](graphics)
+* [os_events](os_events)
+* [time](time)
+* [misc](misc)
+* [string](string)
+* [files](files)
