@@ -5,7 +5,7 @@ Here you can check out commands and what they do or even learn the entire langua
 **If you want to learn the language for the first time** I'd suggest following the listed page order:
 
 **Setup:**
-* [installation](./installation.md)
+* [installation](installation)
 * [how_it_works](how_it_works.md)
 * [first_project](first_project.md)
 
