@@ -8,7 +8,7 @@ By definition, everything in a `Nest` script is a node. Nodes are separated by w
 
 * **Value**: A simple value such as a number or a string.
 
-* **Nested**: A node that holds other nodes, marked by surrounding `()` or `[]`, most often a command such as `(cal 1 + 1)`. 
+* **Nested**: A node that holds other nodes, marked by surrounding `()`, most often a command such as `(cal 1 + 1)`. 
 
 All nested nodes can and will be traversed util they return a **Value** node, for example:
 

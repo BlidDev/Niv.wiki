@@ -47,7 +47,7 @@ Prints out the given `format` and replaces any `{}` with the corresponding trail
 **Return value:** `VOID`.
 
 
-For more complex examples check [input_output.nst](../blob/main/examples/input_output.nst)
+For more complex examples check (input_output.nst](../blob/main/examples/input_output.nst)
 
 
 ___
@@ -59,7 +59,7 @@ ___
 dbg val
 
 // specific use
-print "dbg: {}\n" [dbg 4]
+print "dbg: {}\n" (dbg 4)
 ```
     
 
@@ -86,7 +86,7 @@ ___
 prt val
 
 // specific use
-print "prt: {}\n" [prt 4]
+print "prt: {}\n" (prt 4)
 ```
     
 
@@ -112,7 +112,7 @@ ___
 format format_string Args...
 
 // specific use
-set formatted_str [format "hey {}\n" "there"]
+set formatted_str (format "hey {}\n" "there")
 ```
     
 
@@ -140,7 +140,7 @@ ___
 input msg, Args...
 
 // specific use
-set name  [input "Enter your {}: " "name"] 
+set name  (input "Enter your {}: " "name") 
 ```
     
 
@@ -167,7 +167,7 @@ ___
 inputcast type msg Args...
 
 // specific use
-set num [inputcast I32 "Enter your {}: ", "age"] 
+set num (inputcast I32 "Enter your {}: ", "age") 
 ```
     
 

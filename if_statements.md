@@ -8,7 +8,7 @@ There are 2 ways of implementing an if-statement in Nest, as shown below:
 
 // using a multiline if
 
-if [cal 5 * 5] < 0
+if (cal 5 * 5) < 0
 {
     print "This won\'t run\n"
 }
@@ -23,8 +23,8 @@ else
 
 // or using a single line if
 
-singleif 5 > 0 [print "This will run\n"] // only single "true" node
-singleif 5 < 0 [print "This won\'t\n"] [print "But worry not\n"]  // both "true" and optional "false" node
+singleif 5 > 0 (print "This will run\n") // only single "true" node
+singleif 5 < 0 (print "This won\'t\n") (print "But worry not\n")  // both "true" and optional "false" node
 
 ```
 
@@ -63,11 +63,11 @@ ___
 **usage example:**
 ```Python
 // template
-singleif a op b [...] [...]?
+singleif a op b (...) (...)?
 
 // specific use
-singleif "hey" = "bye" [print "doesn\'t work\n"] 
-singleif "hey" = "bye" [print "doesn\'t work\n"] [print "works\n"] 
+singleif "hey" = "bye" (print "doesn\'t work\n") 
+singleif "hey" = "bye" (print "doesn\'t work\n") (print "works\n") 
 ```
     
 
@@ -76,8 +76,8 @@ singleif "hey" = "bye" [print "doesn\'t work\n"] [print "works\n"]
 * `a`: `STR`
 * `op`: `STR` or `CHAR`
 * `b`: Any value
-* `[...]`: Any node
-* `[...]?`: (Optional) Any node
+* `(...)`: Any node
+* `(...)?`: (Optional) Any node
 
 
 **Desc:**

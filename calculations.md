@@ -11,7 +11,7 @@ ___
 cal a op b
 
 // specific use
-set sum  [cal 2 + 2] 
+set sum  (cal 2 + 2) 
 ```
     
 
@@ -130,7 +130,7 @@ ___
 inv flag
 
 // specific use
-set this_is_true [inv false]
+set this_is_true (inv false)
 ```
     
 
@@ -157,7 +157,7 @@ ___
 abs num
 
 // specific use
-set this_is_positive [abs -4.5]
+set this_is_positive (abs -4.5)
 ```
 
 **Args:**
