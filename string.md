@@ -12,7 +12,7 @@ ___
 stolist val
 
 // specific use
-print "{}\n" [stolist "hello mother"]
+print "{}\n" (stolist "hello mother")
 ```
     
 **Args:**
@@ -37,7 +37,7 @@ ___
 ltostr lst
 
 // specific use
-print "{}\n" [ltostr [stolist "hello mother"]]
+print "{}\n" (ltostr (stolist "hello mother"))
 ```
     
 **Args:**
@@ -62,7 +62,7 @@ ___
 lines val
 
 // specific use
-print "{}\n" [lines "hello   \n there"]
+print "{}\n" (lines "hello   \n there")
 ```
     
 **Args:**
@@ -88,7 +88,7 @@ ___
 words val
 
 // specific use
-print "{}\n" [words "hello   \"th ere\""]
+print "{}\n" (words "hello   \"th ere\"")
 ```
     
 **Args:**
@@ -113,7 +113,7 @@ ___
 s_words val
 
 // specific use
-print "{}\n" [s_words "hello  (fj  fd) \"th ere\""]
+print "{}\n" (s_words "hello  (fj  fd) \"th ere\"")
 ```
     
 **Args:**
@@ -137,7 +137,7 @@ ___
 trim val
 
 // specific use
-print "{}\n" [dbg [trim "\thello there    \n  "]]
+print "{}\n" (dbg (trim "\thello there    \n  "))
 ```
     
 **Args:**

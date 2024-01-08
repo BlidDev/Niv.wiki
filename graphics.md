@@ -45,7 +45,7 @@ ___
 set_clear r g b
 
 // specific use
-set_clear 255 19 [cal 120 / 2]
+set_clear 255 19 (cal 120 / 2)
 ```
     
 
@@ -126,7 +126,7 @@ ___
 set_pixel x y r g b
 
 // specific use
-set_pixel 4 8 [cal 1 * 255] 150 200
+set_pixel 4 8 (cal 1 * 255) 150 200
 ```
     
 
@@ -223,7 +223,7 @@ ___
 get_area x y w h
 
 // specific use
-set lst [get_area 1 1 3 3]
+set lst (get_area 1 1 3 3)
 ```
     
 
@@ -284,7 +284,7 @@ ___
 new_text msg scale
 
 // specific use
-set text1 [new_text [format "hello {}" "world!"] 45]
+set text1 (new_text (format "hello {}" "world!") 45)
 ```
 
 
@@ -341,7 +341,7 @@ ___
 set_tsize id size
 
 // specific use
-set_tsize $text1 [cal 10 * 3]
+set_tsize $text1 (cal 10 * 3)
 ```
 
 
@@ -369,7 +369,7 @@ ___
 set_tpos id x y
 
 // specific use
-set_tpos $text1 [cal 50 / 5] 100
+set_tpos $text2 (cal 50 / 5) 100
 ```
 
 

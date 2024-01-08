@@ -114,7 +114,7 @@ ___
 getf name field_name
 
 // specific use
-set reason_of_death [getf ojb1 job] 
+set reason_of_death (getf ojb1 job)
 ```
     
 

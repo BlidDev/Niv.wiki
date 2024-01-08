@@ -31,7 +31,7 @@ ___
 rng max min
 
 // specific use
-rng 0 [cal 200 + 55]
+rng 0 (cal 200 + 55)
 ```
     
 

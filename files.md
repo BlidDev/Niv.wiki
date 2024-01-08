@@ -14,7 +14,7 @@ ___
 openfile path mode
 
 // specific use
-set file [openfile "res/dummy.txt" 'r']
+set file (openfile "res/dummy.txt" 'r')
 ```
     
 **Args:**
@@ -44,7 +44,7 @@ ___
 readbuf path
 
 // specific use
-set buffer [readbuf "res/dummy.txt" 'r']
+set buffer (readbuf "res/dummy.txt" 'r')
 ```
     
 **Args:**

@@ -32,7 +32,7 @@ ___
 key_pressed key
 
 // specific use
-singleif [key_pressed Delete] = true [print "Delete\n"]
+singleif (key_pressed Delete) = true (print "Delete\n")
 ```
     
 **Args:**

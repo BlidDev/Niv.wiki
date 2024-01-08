@@ -13,7 +13,7 @@ The easiest way to define a list is by writing a list literal like so:
 
 ```Cpp
 
-set lst {1 "2" (cal true & false] {"another" "list"}}
+set lst {1 "2" (cal true & false) {"another" "list"}}
 //             ^                  ^
 //             |                  or even be another list
 //             an element can be a result of a node
@@ -24,7 +24,7 @@ ___
 
 **usage example:**
 ```Python
-set lst (lempty]
+set lst (lempty)
 ```
     
 
@@ -46,7 +46,7 @@ llen name
 
 // specific use
 set lst {"hello" 1 2 3}
-print "{}\n" (llen lst]
+print "{}\n" (llen lst)
 ```
     
 **Args:**
@@ -68,7 +68,7 @@ ___
 repeat val times
 
 // specific use
-set lst (repeat "a" 1024]
+set lst (repeat "a" 1024)
 ```
     
 **Args:**
@@ -94,7 +94,7 @@ ___
 repeatl val times
 
 // specific use
-set lst (repeat {1 2 3} 3]
+set lst (repeat {1 2 3} 3)
 // creates {1 2 3 1 2 3 1 2 3}
 ```
     
@@ -109,7 +109,7 @@ Repeats the elements inside `val` `times` times and returns that as a `LIST`.
 
 **Return value:** `LIST`.
 
-For more complex examples check (lists.nst](../blob/main/examples/lists.nst)
+For more complex examples check [lists.nst](../blob/main/examples/lists.nst)
 
 ___
 ## **gete**
@@ -121,7 +121,7 @@ gete name index
 
 // specific use
 set lst {1 2 3}
-print "{}\n" (gete lst 2]
+print "{}\n" (gete lst 2)
 ```
     
 **Args:**
@@ -147,7 +147,7 @@ gete name index val
 
 // specific use
 set lst {1 2 3}
-print "{}\n" (sete lst 2 "a"]
+print "{}\n" (sete lst 2 "a")
 ```
     
 **Args:**

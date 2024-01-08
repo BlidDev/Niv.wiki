@@ -11,7 +11,7 @@ ___
 new_timer delay
 
 // specific use
-set timer1 [new_timer 500]
+set timer1 (new_timer 500)
 ```
 
 
@@ -38,7 +38,7 @@ ___
 timer_elapsed id
 
 // specific use
-singleif [timer_elapsed $timer1] = true (print "passed\n")
+singleif (timer_elapsed $timer1) = true (print "passed\n")
 ```
 
 
