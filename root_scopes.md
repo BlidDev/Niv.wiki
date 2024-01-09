@@ -1,5 +1,5 @@
 # Overview:
-Functions are an inseparable part of any language and Nest is no diffrent. Nest's alternative to functions is are called `root scopes`.
+Functions are an inseparable part of any language and Niv is no diffrent. Niv's alternative to functions is are called `root scopes`.
 
 ```cpp
 
@@ -30,7 +30,7 @@ Functions are an inseparable part of any language and Nest is no diffrent. Nest'
 ___
 ## **Arguments**
 
-Root scopes' aruguments, as any variable in `Nest`, can be of any type. When passing values into aruguments, the program pushes new variables given the arugument names with the corresponding values, and releases them after the root scope has finished running. So, calling the `add` root scope from the example would look like this behind the scenes:
+Root scopes' aruguments, as any variable in `Niv`, can be of any type. When passing values into aruguments, the program pushes new variables given the arugument names with the corresponding values, and releases them after the root scope has finished running. So, calling the `add` root scope from the example would look like this behind the scenes:
 
 ```Cpp
 #MAIN |
@@ -47,7 +47,7 @@ Root scopes' aruguments, as any variable in `Nest`, can be of any type. When pas
     release num2
 #add
 ```
-*Important:* because of how aruguments are handled and how Nest only has one variable stack for the entirety of the program, root scopes can use/set/release variables outside of their scope, **meaning calling a variable the same name as one of the aruguments will cause it to be released after calling the root scope**. This will *(hopefully)* change in the future.
+*Important:* because of how aruguments are handled and how Niv only has one variable stack for the entirety of the program, root scopes can use/set/release variables outside of their scope, **meaning calling a variable the same name as one of the aruguments will cause it to be released after calling the root scope**. This will *(hopefully)* change in the future.
 
 
 ___

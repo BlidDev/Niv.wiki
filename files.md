@@ -1,6 +1,6 @@
 # Overview:
 
-Just in case, Nest comes with a simple file I/O API that allows you to create, read and write files.
+Just in case, Niv comes with a simple file I/O API that allows you to create, read and write files.
 
 _Important to note:_ Files are opened by the API **in text mode and not binary**.
 It is only possible to open a file in input or output mode, but **not both**.
@@ -29,7 +29,7 @@ This command has 2 modes and behaves differently in each:
 * `r` : opens an existing file at the specified `path` and adds it to the `input file` stack.
 * `w` : opens an existing file in write mode, or creates a new one if the path doesn't exist, and adds it to the `output file` stack.
 
-_Important to note:_ `path` is relative to the path of the `Nest` executable, not the `nst` file.
+_Important to note:_ `path` is relative to the path of the `Niv` executable, not the `nst` file.
 
 **Return value:** `VOID`.
 

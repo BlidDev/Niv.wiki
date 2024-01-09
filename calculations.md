@@ -1,6 +1,6 @@
 # Overview:
 
-This chapter covers operations you can perform on variables in Nest.
+This chapter covers operations you can perform on variables in Niv.
 
 ___
 ## **cal**

@@ -1,6 +1,6 @@
 # Overview:
 
-UserType is Nest's equivilant of a struct; it basically acts as a `typedef struct` would in `C`. You can define a new UserType in your program like so:
+UserType is Niv's equivilant of a struct; it basically acts as a `typedef struct` would in `C`. You can define a new UserType in your program like so:
 
 ```C
 @NAME

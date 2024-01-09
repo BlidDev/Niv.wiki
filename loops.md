@@ -1,5 +1,5 @@
 # Overview:
-It is possible to create both `for` style and `while` loops in Nest using these 2 methods:
+It is possible to create both `for` style and `while` loops in Niv using these 2 methods:
 
 ```Cpp
 

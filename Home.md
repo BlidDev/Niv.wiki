@@ -1,4 +1,4 @@
-## Welcome to the Nest wiki!
+## Welcome to the Niv wiki!
 
 Here you can check out commands and what they do or even learn the entire language as a whole.
 

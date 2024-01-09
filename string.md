@@ -1,6 +1,6 @@
 # Overview:
 
-Out of the gate, Nest comes with some basic string manipulation commands.
+Out of the gate, Niv comes with some basic string manipulation commands.
 
 
 ___

@@ -1,5 +1,5 @@
 # Overview:
-Nest comes with a simple pixel canvas API, and this chapter will explain how to use it.
+Niv comes with a simple pixel canvas API, and this chapter will explain how to use it.
 
 **The way it works:** The canvas has 2 pixel buffers, one for `display` and one for `drawing`. 
 When you're editing your canvas, you're actually editing the `drawing` buffer. Then, when your frame is ready to be shown to the screen, you can run `apply` in order to copy the `drawing` buffer into the `display` one, meaning your changes can actually be shown.

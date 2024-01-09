@@ -1,6 +1,6 @@
 # Overview:
 
-This chapter focuses on the ways you can manage input and output in Nest.
+This chapter focuses on the ways you can manage input and output in Niv.
 
 ___
 ## **post**

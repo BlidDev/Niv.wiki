@@ -1,6 +1,6 @@
 # Overview:
 
-Nest supports both single-script projects and multi-scipts ones. This chapter will walk you through how to create and manage both.
+Niv supports both single-script projects and multi-scipts ones. This chapter will walk you through how to create and manage both.
 
 
 ___
@@ -11,7 +11,7 @@ Say we have this script we want to run:
 ```Python
 // hello_world.nst
 #MAIN |
-    print "Hello, Nest!\n"
+    print "Hello, Niv!\n"
 #MAIN
 ```
 
@@ -20,17 +20,17 @@ The simplest way to run it would be:
 ```Bash
 cargo run -- -f path/to/hello_world.nst
 or
-./nest -f path/to/hello_world.nst
+./niv -f path/to/hello_world.nst
 ```
 
 The `-f` parameter is short for `--file-list`, which will be explained later.
 
-This would run our script and print `Hello, Nest!` to the screen.
+This would run our script and print `Hello, Niv!` to the screen.
 
 ___
 ## Multi script projects
 
-There are two ways to structure a mutlifile porject in Nest, the first being a simple `file-list` and the second being a `project-file`.
+There are two ways to structure a mutlifile porject in Niv, the first being a simple `file-list` and the second being a `project-file`.
 
 For explaining it better, we will use two demo files:
 
@@ -57,7 +57,7 @@ As shown before, the simplest way to run a multi-script project is using a `file
 ```Bash
 cargo run -- -f path/to/helper.nst path/to/main.nst
 or
-./nest -f path/to/helper.nst path/to/main.nst
+./niv -f path/to/helper.nst path/to/main.nst
 ```
 
 would run the program as expected.
@@ -81,7 +81,7 @@ that would be called like so:
 
 ```Bash
 cargo run -- -p path/to/project.prj
-./nest -p path/to/project.prj
+./niv -p path/to/project.prj
 ```
 
 A project file does exactly what a `file-list` does, only it's in a single neat file instead of having to expand on the "compiliation" line every time a new file is added.

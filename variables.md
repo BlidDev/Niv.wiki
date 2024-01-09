@@ -1,6 +1,6 @@
 # Overview:
 
-A variable in Nest can be one of the following types:
+A variable in Niv can be one of the following types:
 ```Cpp
 VOID
 I32
@@ -18,7 +18,7 @@ All variables are type dynamic meaning they can change their type based on the v
 ___
 ### **Accessing a variable's value**
 
-In order to access a variable's actual value in `Nest`, write **`$`** followed by your variable's name (for example `$myvar`). This will tell `Nest` to look through the stack for your variable name and return its value if it exists.
+In order to access a variable's actual value in `Niv`, write **`$`** followed by your variable's name (for example `$myvar`). This will tell `Niv` to look through the stack for your variable name and return its value if it exists.
 
 ___
 ## **set**

@@ -1,6 +1,6 @@
 # Overview:
 
-Aside from traditional `std::cin` style user input shown in [input_and_output](input_and_output.md), Nest  offers a way to check immidate keyboard key presses.
+Aside from traditional `std::cin` style user input shown in [input_and_output](input_and_output.md), Niv  offers a way to check immidate keyboard key presses.
 
 ___
 ## **handle_input**

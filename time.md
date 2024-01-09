@@ -1,6 +1,6 @@
 # Overview:
 
-While there is technically a way to measure time using `get_millis`, using this method is limiting and hard to work with. So to fill this gap, Nest includes a built-in timer functionality that can help you measure time in your program, completely independently from graphics.
+While there is technically a way to measure time using `get_millis`, using this method is limiting and hard to work with. So to fill this gap, Niv includes a built-in timer functionality that can help you measure time in your program, completely independently from graphics.
 
 ___
 ## **new_timer**
