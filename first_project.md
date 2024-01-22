@@ -9,7 +9,7 @@ ___
 Say we have this script we want to run:
 
 ```Python
-// hello_world.nst
+// hello_world.niv
 #MAIN |
     print "Hello, Niv!\n"
 #MAIN
@@ -18,9 +18,9 @@ Say we have this script we want to run:
 The simplest way to run it would be:
 
 ```Bash
-cargo run -- -f path/to/hello_world.nst
+cargo run -- -f path/to/hello_world.niv
 or
-./niv -f path/to/hello_world.nst
+./niv -f path/to/hello_world.niv
 ```
 
 The `-f` parameter is short for `--file-list`, which will be explained later.
@@ -35,14 +35,14 @@ There are two ways to structure a mutlifile porject in Niv, the first being a si
 For explaining it better, we will use two demo files:
 
 ```Python
-// helper.nst
+// helper.niv
 
 #helper_func | 
     print "Hello from helper_func!\n"
 #helper_func
 ```
 ```Python
-// main.nst
+// main.niv
 
 #MAIN | 
     helper_func
@@ -55,9 +55,9 @@ ___
 As shown before, the simplest way to run a multi-script project is using a `file-list`: the files get loaded into the buffer according to the order the list was entered. So, the line
 
 ```Bash
-cargo run -- -f path/to/helper.nst path/to/main.nst
+cargo run -- -f path/to/helper.niv path/to/main.niv
 or
-./niv -f path/to/helper.nst path/to/main.nst
+./niv -f path/to/helper.niv path/to/main.niv
 ```
 
 would run the program as expected.
@@ -71,8 +71,8 @@ The solution to that would be a `project-file` like so:
 
 ```
 # project.prj
-helper.nst
-main.nst
+helper.niv
+main.niv
 # or even another project file:
 # ../libs/mathlib/mathlib.prj
 ```
