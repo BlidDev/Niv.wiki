@@ -33,5 +33,5 @@ cargo build --release
 
 Alternatively, you can just build and run it directly with:
 ```Niv
-cargo run -- -f path/to/script.nst
+cargo run -- -f path/to/script.niv
 ```
