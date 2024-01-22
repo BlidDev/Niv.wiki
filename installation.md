@@ -4,7 +4,7 @@ This chapter will exaplain how to quickly get everything up and running for you 
 
 ___
 ## Precompiled binary
-Precompiled binaries of Niv can be found and dowloaded [here](www.youtube.com/c/BlidDev/where_are_the_binaries?). Once downloaded, you're good to continue on to the next tutorials.
+Precompiled binaries of Niv can be found and dowloaded [here](https://github.com/BlidDev/Niv/releases/tag/Latest). Once downloaded, you're good to continue on to the next tutorials.
 
 ___
 ## Building Niv from source
